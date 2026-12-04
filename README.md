@@ -74,9 +74,7 @@ The project now owns a direct local database at `data/client_deliverables.sqlite
 python -m scripts.init_sqlite
 ```
 
-The schema is `client_deliverables` with client, project, deliverable, workstream, owner, status, priority, due date, progress percentage, blocker, next action, last update, and `is_sample`.
-
-Seed rows are fictional illustrative records only. Replace them before using the application for real reporting. No PostgreSQL, external SQL server, Docker database, or Notion deliverables database is required.
+The schema is `client_deliverables` with client, project, deliverable, workstream, owner, status, priority, due date, progress percentage, blocker, next action, last update, and `is_sample`.Seed rows are fictional illustrative records only.
 
 ## Evaluation suite
 
