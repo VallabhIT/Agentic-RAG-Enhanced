@@ -11,14 +11,14 @@ The design intentionally stays simple:
 
 ## Current Notion knowledge sources
 
-The current workspace structure under **My Personal Things** contains separate pages for:
+The current notion knowledge contains separate pages for:
 - Agentic RAG — Project Notes & Integration Plan
 - Himachal Pradesh Winter Itinerary | 1–8 Jan 2027
 - Grocery Shopping List
 - Important Events in Indian History
 - Weekday routine
 
-The ingestion script handles headings, paragraphs, lists, code, callouts, task items, and Notion tables. Each page is supplied explicitly through `NOTION_PAGE_IDS`; the parent page is only a navigation page and does not need to be indexed. Do not put a client-deliverables database into the Notion ingestion list.
+The ingestion script handles headings, paragraphs, lists, code, callouts, task items, and Notion tables. Each page is supplied explicitly through `NOTION_PAGE_IDS`; the parent page is only a navigation page and does not need to be indexed.
 
 ## Agent workflow
 
